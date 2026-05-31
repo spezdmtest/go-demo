@@ -1,9 +1,11 @@
 package main
 
+import "math"
+
 func main() {
 	//	fmt.Printf("Привет")
 	var userHeight = 1.9
 	var userKg float64 = 100
-	var IMT = userKg / userHeight
+	var IMT = userKg / math.Pow(userHeight, 2)
 
 }
