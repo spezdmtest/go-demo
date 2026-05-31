@@ -3,7 +3,7 @@ package main
 func main() {
 	//	fmt.Printf("Привет")
 	var userHeight = 1.9
-	var userKg float64 = 100
-	var IMT = userKg / userHeight
+	var userKg = 100
+	var IMT = float64(userKg) / userHeight
 
 }
