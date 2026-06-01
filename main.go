@@ -12,12 +12,11 @@ func main() {
 	const IMTPower = 2
 	userHeight := 1.9
 	userKg := 100.0
-	fmt.Print("____Калькулятор індексу маси тіла (ІМТ)____\n")
-	fmt.Print("Введіть ваш ріст в метрах: ")
+	fmt.Println("____Калькулятор індексу маси тіла (ІМТ)____")
+	fmt.Print("Введіть ваш ріст в сантиметрах: ")
 	fmt.Scan(&userHeight)
 	fmt.Print("Введіть вашу вагу: ")
 	fmt.Scan(&userKg)
-	IMT := userKg / math.Pow(userHeight, IMTPower)
-	fmt.Print("Ваш індекс ваги тіла: ")
-	fmt.Printf("%.2f%%", IMT)
+	IMT := userKg / math.Pow(userHeight/100, IMTPower)
+	fmt.Printf("Ваш індекс ваги тіла: %.0f%%", IMT)
 }
