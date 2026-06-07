@@ -14,8 +14,9 @@ func main() {
 		userKg, userHeight := getUserInput()
 		IMT, err := calculateIMT(userKg, userHeight)
 		if err != nil {
-			fmt.Println("Помилка:", err)
-			continue
+			// fmt.Println("Помилка:", err)
+			// continue
+			panic("Помилка")
 		}
 		outputResult(IMT)
 		isRepeatCalculation := checkRepeatCalculation()
