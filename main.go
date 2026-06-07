@@ -6,10 +6,12 @@ import (
 )
 
 func main() {
-	i := 0
-	for {
+
+	for i := 0; i < 10; i++ {
+		if i == 5 {
+			break // вихід из цикла при достижении i == 5
+		}
 		fmt.Printf("%d\n", i)
-		i++
 	}
 
 	//	fmt.Printf("Привіт")
