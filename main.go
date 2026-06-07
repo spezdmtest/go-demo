@@ -6,8 +6,10 @@ import (
 )
 
 func main() {
-	for i := 0; i < 10; i++ {
+	i := 0
+	for {
 		fmt.Printf("%d\n", i)
+		i++
 	}
 
 	//	fmt.Printf("Привіт")
