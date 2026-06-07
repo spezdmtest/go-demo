@@ -6,6 +6,10 @@ import (
 )
 
 func main() {
+	for i := 0; i < 10; i++ {
+		fmt.Printf("%d\n", i)
+	}
+
 	//	fmt.Printf("Привіт")
 	// var userHeight = 1.9
 	// var userKg float64 = 100
