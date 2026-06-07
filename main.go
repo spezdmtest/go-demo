@@ -20,6 +20,10 @@ func main() {
 	fmt.Print("Введіть вашу вагу: ")
 	fmt.Scan(&userKg)
 	IMT := userKg / math.Pow(userHeight/100, IMTPower)
-	result := fmt.Sprintf("Ваш індекс ваги тіла: %.0f%%", IMT)
+	outputResult(IMT)
+}
+
+func outputResult(imt float64) {
+	result := fmt.Sprintf("Ваш індекс ваги тіла: %.0f%%", imt)
 	fmt.Println(result)
 }
